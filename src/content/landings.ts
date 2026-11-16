@@ -426,6 +426,13 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
       ],
       sections: [
         {
+          h2: 'Un restaurant au cœur de Bernex',
+          paragraphs: [
+            "Makda se trouve rue de Bernex, la rue principale qui traverse le village de Bernex, dans la campagne genevoise à l'ouest de Genève. Le restaurant est à quelques minutes des hameaux de Lully et de Sézenove, et des communes voisines de Confignon, Onex, Aire-la-Ville et Cartigny.",
+            "Pour un déjeuner en semaine, un dîner en famille, un repas d'équipe ou une fête, c'est un restaurant de village facile d'accès, avec un parking gratuit et une terrasse aux beaux jours.",
+          ],
+        },
+        {
           h2: 'En voiture',
           paragraphs: [
             "Depuis le centre de Genève, suivez la route de Chancy en direction de Bernex, puis rejoignez la rue de Bernex qui traverse le village. Makda se trouve au numéro 224. Le parking est gratuit.",
@@ -449,6 +456,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
         },
       ],
       faq: [
+        { q: 'Où se trouve le restaurant Makda à Bernex ?', a: "Rue de Bernex 224, 1233 Bernex, au centre du village, à quelques minutes de Lully, Sézenove, Confignon et Onex." },
         { q: 'Y a-t-il un parking ?', a: 'Oui, le parking est gratuit.' },
         { q: 'Comment venir en tram ?', a: "Prenez le tram 14 en direction de Bernex-Vailly, puis rejoignez la rue de Bernex. Le bouton Itinéraire vous indique le trajet exact depuis l'endroit où vous êtes." },
         { q: 'Quels sont les horaires ?', a: 'Mardi à samedi de 11h30 à 14h00 et de 18h00 à 22h30, dimanche de 12h00 à 17h00. Fermé le lundi.' },
@@ -479,6 +487,13 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
       ],
       sections: [
         {
+          h2: 'A restaurant in the heart of Bernex',
+          paragraphs: [
+            'Makda is on Rue de Bernex, the main street running through the village of Bernex, in the Geneva countryside west of the city. The restaurant is a few minutes from the hamlets of Lully and Sézenove and from the neighbouring communes of Confignon, Onex, Aire-la-Ville and Cartigny.',
+            'For a weekday lunch, a family dinner, a team meal or a party, it is an easy-to-reach village restaurant with free parking and a terrace in fine weather.',
+          ],
+        },
+        {
           h2: 'By car',
           paragraphs: [
             'From central Geneva, follow Route de Chancy towards Bernex, then take Rue de Bernex through the village. Makda is at number 224. Parking is free.',
@@ -502,6 +517,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
         },
       ],
       faq: [
+        { q: 'Where is Makda restaurant in Bernex?', a: 'Rue de Bernex 224, 1233 Bernex, in the village centre, a few minutes from Lully, Sézenove, Confignon and Onex.' },
         { q: 'Is there parking?', a: 'Yes, parking is free.' },
         { q: 'How do I get there by tram?', a: 'Take tram 14 towards Bernex-Vailly, then make your way to Rue de Bernex. The Directions button shows the exact route from wherever you are.' },
         { q: 'What are the opening hours?', a: 'Tuesday to Saturday 11:30am–2pm and 6pm–10:30pm, Sunday 12pm–5pm. Closed on Monday.' },

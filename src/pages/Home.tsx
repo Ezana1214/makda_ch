@@ -132,26 +132,36 @@ const Home = () => {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-4xl md:text-5xl font-serif mb-6" style={{ color: '#5A2B20', fontWeight: 400 }}>
-                {language === 'fr' ? 'Vivez l\'ambiance authentique de Makda' : 'Experience the authentic atmosphere of Makda'}
+                {language === 'fr' ? 'Votre restaurant au cœur de Bernex' : 'Your restaurant in the heart of Bernex'}
               </h2>
               <p className="text-lg leading-relaxed mb-6" style={{ color: '#7A5852', fontWeight: 400 }}>
                 {language === 'fr'
-                  ? 'Plongez dans un cadre authentique et accueillant, où chaque détail a été pensé pour vous offrir une expérience unique. Que ce soit pour un dîner en famille ou entre amis, Makda est l\'endroit idéal.'
-                  : 'Immerse yourself in an authentic and welcoming setting, where every detail has been designed to offer you a unique experience. Whether for a family dinner or with friends, Makda is the ideal place.'}
+                  ? 'Makda est un restaurant familial installé rue de Bernex, au centre du village, à l\'ouest de Genève. On y vient de Bernex, de Lully et de Sézenove, mais aussi de Confignon, d\'Onex, d\'Aire-la-Ville ou du centre-ville : le tram 14 s\'arrête à Bernex et le parking est gratuit. Pour un déjeuner, un dîner en famille ou une soirée entre amis, Makda est l\'endroit idéal.'
+                  : 'Makda is a family-run restaurant on Rue de Bernex, in the centre of the village, west of Geneva. Guests come from Bernex, Lully and Sézenove, as well as Confignon, Onex, Aire-la-Ville and the city centre: tram 14 runs to Bernex and parking is free. For lunch, a family dinner or an evening with friends, Makda is the ideal place.'}
               </p>
               <p className="text-lg leading-relaxed mb-8" style={{ color: '#7A5852', fontWeight: 400 }}>
                 {language === 'fr'
                   ? 'Laissez-vous transporter par une atmosphère conviviale et des saveurs raffinées qui éveilleront vos sens. Profitez d\'un moment de détente et de partage autour de la richesse culinaire de la Corne de l\'Afrique.'
                   : 'Let yourself be transported by a friendly atmosphere and refined flavors that will awaken your senses. Enjoy a moment of relaxation and sharing around the culinary richness of the Horn of Africa.'}
               </p>
-              <Link
-                to={to('history')}
-                className="inline-flex items-center gap-2 text-lg hover:gap-4 transition-all underline"
-                style={{ color: '#5A2B20', fontWeight: 400 }}
-              >
-                {language === 'fr' ? 'Notre histoire et traditions' : 'Our story and traditions'}
-                <ArrowRight size={20} />
-              </Link>
+              <div className="flex flex-col sm:flex-row gap-x-8 gap-y-3">
+                <Link
+                  to={to('history')}
+                  className="inline-flex items-center gap-2 text-lg hover:gap-4 transition-all underline"
+                  style={{ color: '#5A2B20', fontWeight: 400 }}
+                >
+                  {language === 'fr' ? 'Notre histoire et traditions' : 'Our story and traditions'}
+                  <ArrowRight size={20} />
+                </Link>
+                <Link
+                  to={to('access')}
+                  className="inline-flex items-center gap-2 text-lg hover:gap-4 transition-all underline"
+                  style={{ color: '#5A2B20', fontWeight: 400 }}
+                >
+                  {language === 'fr' ? 'Venir à Bernex' : 'Getting to Bernex'}
+                  <ArrowRight size={20} />
+                </Link>
+              </div>
             </motion.div>
           </div>
         </div>
