@@ -36,7 +36,7 @@ export const buffet = {
   when: 'Chaque 1er dimanche du mois',
   hours: 'de 12h00 à 17h00',
   price: '30 CHF par personne',
-  includes: 'Boissons chaudes et sirops à discrétion inclus. Réservation conseillée.',
+  includes: 'Café et sirops à volonté inclus. Réservation conseillée.',
 };
 
 export const buffetEn = {
@@ -44,7 +44,7 @@ export const buffetEn = {
   when: 'Every first Sunday of the month',
   hours: '12pm to 5pm',
   price: 'CHF 30 per person',
-  includes: 'Hot drinks and cordials included. Booking recommended.',
+  includes: 'Unlimited coffee and fruit syrups included. Booking recommended.',
 };
 
 // Privatisation (confirmé par Ezana le 13.11.2026)

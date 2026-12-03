@@ -189,7 +189,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
     fr: {
       title: 'Buffet éthiopien à volonté le 1er dimanche du mois – Makda Bernex',
       description:
-        "Buffet éthiopien et érythréen à volonté chaque premier dimanche du mois chez Makda à Bernex, de 12h à 17h, 30 CHF par personne, boissons chaudes et sirops inclus.",
+        "Buffet éthiopien et érythréen à volonté chaque premier dimanche du mois chez Makda à Bernex, de 12h à 17h, 30 CHF par personne, café et sirops à volonté inclus.",
       hero: {
         image: '/source/buffet-plats-makda.webp',
         alt: 'Plats du buffet éthiopien de Makda',
@@ -200,7 +200,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
       highlights: [
         { icon: 'calendar', title: '1er dimanche du mois', text: 'Le buffet revient chaque premier dimanche du mois.' },
         { icon: 'clock', title: 'De 12h00 à 17h00', text: 'Un long service pour un brunch tardif, un déjeuner ou un goûter salé.' },
-        { icon: 'coins', title: '30 CHF par personne', text: 'Boissons chaudes et sirops à discrétion inclus.' },
+        { icon: 'coins', title: '30 CHF par personne', text: 'Café et sirops à volonté inclus.' },
       ],
       sections: [
         {
@@ -225,7 +225,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
         { q: 'Faut-il réserver pour le buffet ?', a: 'C’est conseillé : le buffet est très demandé. Réservez en ligne via TheFork ou par téléphone.' },
         {
           q: 'Que comprend le prix de 30 CHF ?',
-          a: "L'accès au buffet à volonté ainsi que les boissons chaudes et les sirops à discrétion. Les autres boissons (vins, bières, tej…) sont à la carte.",
+          a: "L'accès au buffet à volonté ainsi que le café et les sirops à volonté. Les autres boissons (thé, vins, bières, tej…) sont à la carte.",
         },
         { q: 'Y a-t-il des plats végétariens ?', a: 'Oui, le buffet comprend des plats végétariens, notamment à base de lentilles et de pois cassés.' },
         { q: 'Le restaurant est-il ouvert à la carte les autres dimanches ?', a: 'Oui, Makda est ouvert tous les dimanches de 12h00 à 17h00, avec la carte habituelle.' },
@@ -240,7 +240,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
     en: {
       title: 'All-you-can-eat Ethiopian buffet, first Sunday of the month – Makda',
       description:
-        'All-you-can-eat Ethiopian and Eritrean buffet every first Sunday of the month at Makda in Bernex, Geneva, 12pm to 5pm, CHF 30 per person, hot drinks and cordials included.',
+        'All-you-can-eat Ethiopian and Eritrean buffet every first Sunday of the month at Makda in Bernex, Geneva, 12pm to 5pm, CHF 30 per person, unlimited coffee and fruit syrups included.',
       hero: {
         image: '/source/buffet-plats-makda.webp',
         alt: "Dishes from Makda's Ethiopian buffet",
@@ -251,7 +251,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
       highlights: [
         { icon: 'calendar', title: 'First Sunday of the month', text: 'The buffet returns on the first Sunday of every month.' },
         { icon: 'clock', title: '12pm to 5pm', text: 'A long service for a late brunch, lunch or an afternoon bite.' },
-        { icon: 'coins', title: 'CHF 30 per person', text: 'Unlimited hot drinks and cordials included.' },
+        { icon: 'coins', title: 'CHF 30 per person', text: 'Unlimited coffee and fruit syrups included.' },
       ],
       sections: [
         {
@@ -276,7 +276,7 @@ export const landings: Record<LandingId, Record<Lang, LandingContent>> = {
         { q: 'Do I need to book for the buffet?', a: 'It is recommended, as the buffet is popular. Book online through TheFork or by phone.' },
         {
           q: 'What does the CHF 30 price include?',
-          a: 'Unlimited access to the buffet plus hot drinks and cordials. Other drinks (wine, beer, tej…) are charged separately.',
+          a: 'Unlimited access to the buffet plus unlimited coffee and fruit syrups. Other drinks (tea, wine, beer, tej…) are charged separately.',
         },
         { q: 'Are there vegetarian dishes?', a: 'Yes, the buffet includes vegetarian dishes, especially lentil and split pea stews.' },
         { q: 'Are you open on other Sundays?', a: 'Yes, Makda is open every Sunday from 12pm to 5pm with the regular menu.' },
