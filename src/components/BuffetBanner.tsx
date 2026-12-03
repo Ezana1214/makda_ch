@@ -2,11 +2,13 @@ import { Link } from 'react-router-dom';
 import { CalendarDays, ArrowRight } from 'lucide-react';
 import { buffet, buffetEn } from '../data/restaurant';
 import { useLanguage } from '../context/LanguageContext';
+import { formatBuffetDate, useNextBuffet } from '../lib/buffet';
 
 /** Bandeau : buffet à volonté du premier dimanche du mois */
 const BuffetBanner = ({ link = true }: { link?: boolean }) => {
   const { lang, L, to } = useLanguage();
   const b = lang === 'en' ? buffetEn : buffet;
+  const next = useNextBuffet();
   return (
     <section className="px-4 py-10" style={{ backgroundColor: '#401400' }}>
       <div className="container mx-auto max-w-5xl flex flex-col md:flex-row items-center gap-6 md:gap-10 text-center md:text-left">
@@ -14,6 +16,11 @@ const BuffetBanner = ({ link = true }: { link?: boolean }) => {
           <CalendarDays size={30} className="text-brown-dark" />
         </span>
         <div className="flex-1">
+          {next && (
+            <p className="inline-block mb-3 px-3 py-1 rounded-full text-sm font-semibold" style={{ backgroundColor: '#E8833A', color: '#401400' }}>
+              {L('Prochain buffet : ', 'Next buffet: ')}{formatBuffetDate(next.date, lang)}
+            </p>
+          )}
           <h2 className="text-2xl md:text-3xl font-serif text-white mb-2" style={{ fontWeight: 300 }}>
             {b.title}
           </h2>

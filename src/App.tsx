@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import TopBar from './components/TopBar';
+import BuffetAnnouncement from './components/BuffetAnnouncement';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -31,6 +32,7 @@ function App() {
   return (
     <div className="min-h-screen bg-cream pb-16 lg:pb-0">
       <ScrollToTop />
+      <BuffetAnnouncement />
       <TopBar />
       <Navbar />
       <main>

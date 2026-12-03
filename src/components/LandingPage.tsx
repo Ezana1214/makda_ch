@@ -12,6 +12,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { landings, cateringServiceJsonLd, type IconName, type LandingId } from '../content/landings';
 import { SITE_URL, restaurant } from '../data/restaurant';
 import { routes } from '../i18n';
+import { formatBuffetDate, useNextBuffet } from '../lib/buffet';
 
 const icons: Record<IconName, LucideIcon> = {
   wheat: Wheat, leaf: Leaf, alert: AlertCircle, calendar: CalendarDays, clock: Clock, coins: Coins, coffee: Coffee,
@@ -41,6 +42,7 @@ const LandingPage = ({ id, children }: { id: LandingId; children?: ReactNode }) 
   const c = landings[id][lang];
   const path = routes[id][lang];
   const isCatering = CATERING.includes(id);
+  const nextB = useNextBuffet();
 
   const breadcrumb = {
     '@context': 'https://schema.org',
@@ -86,6 +88,11 @@ const LandingPage = ({ id, children }: { id: LandingId; children?: ReactNode }) 
           <p className="text-sm uppercase tracking-widest mb-4" style={{ color: '#EBCDAD' }}>{c.hero.kicker}</p>
           <h1 className="text-4xl md:text-6xl font-serif mb-5 text-white" style={{ fontWeight: 400 }}>{c.hero.h1}</h1>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto" style={{ fontWeight: 400 }}>{c.hero.lead}</p>
+          {id === 'buffet' && nextB && (
+            <p className="inline-block mt-6 px-5 py-2 rounded-full text-base md:text-lg font-semibold" style={{ backgroundColor: '#E8833A', color: '#401400' }}>
+              {L('Prochain buffet : ', 'Next buffet: ')}{formatBuffetDate(nextB.date, lang)} · 12h–17h
+            </p>
+          )}
         </motion.div>
       </section>
 
