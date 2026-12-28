@@ -5,7 +5,7 @@ import { formatBuffetDate, useNextBuffet } from '../lib/buffet';
 
 /**
  * Bandeau tout en haut du site, visible automatiquement la semaine du buffet
- * (du lundi au dimanche 17h). Rien à modifier d'un mois à l'autre.
+ * (dans les 6 jours qui précèdent, jusqu'à la fin du service). Rien à modifier d'un mois à l'autre.
  */
 const BuffetAnnouncement = () => {
   const { lang, L, to } = useLanguage();
@@ -27,11 +27,11 @@ const BuffetAnnouncement = () => {
       style={{ backgroundColor: '#E8833A', color: '#401400' }}
     >
       <span className="font-semibold">
-        {when}{lang === 'fr' ? ' :' : ':'} {L('buffet éthiopien à volonté', 'all-you-can-eat Ethiopian buffet')}
+        {when}{lang === 'fr' ? ' :' : ':'} {next.name[lang]}
       </span>
-      <span className="hidden sm:inline"> · 12h–17h · {L('30 CHF / pers.', 'CHF 30 pp')}</span>
+      <span className="hidden sm:inline"> · {next.hours[lang]} · {L('30 CHF / pers.', 'CHF 30 pp')}</span>
       <span className="inline-flex items-center gap-1 ml-2 underline underline-offset-2 font-semibold">
-        {next.daysLeft === 0 ? L("Jusqu'à 17h", 'Until 5pm') : L('Réserver', 'Book')} <ArrowRight size={14} />
+        {next.daysLeft === 0 ? next.until[lang] : L('Réserver', 'Book')} <ArrowRight size={14} />
       </span>
     </Link>
   );

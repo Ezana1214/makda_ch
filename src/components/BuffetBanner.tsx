@@ -22,11 +22,19 @@ const BuffetBanner = ({ link = true }: { link?: boolean }) => {
             </p>
           )}
           <h2 className="text-2xl md:text-3xl font-serif text-white mb-2" style={{ fontWeight: 300 }}>
-            {b.title}
+            {next?.special ? next.special.title[lang] : b.title}
           </h2>
           <p className="text-white/85 leading-relaxed" style={{ fontWeight: 400 }}>
-            {b.when} · {b.hours} · <strong className="font-medium text-white">{b.price}</strong>
-            <span className="block mt-1">{b.includes}</span>
+            {next?.special ? next.hours[lang] : `${b.when} · ${b.hours}`} · <strong className="font-medium text-white">{b.price}</strong>
+            <span className="block mt-1">{next?.special ? next.special.extra[lang] : b.includes}</span>
+            {next?.cancelled && (
+              <span className="block mt-1">
+                {L(
+                `Pas de buffet le ${formatBuffetDate(next.cancelled, lang)} : le restaurant est ouvert à la carte, de 12h à 17h.`,
+                `No buffet on ${formatBuffetDate(next.cancelled, lang)}: we are open with the regular menu, 12pm to 5pm.`
+              )}
+              </span>
+            )}
           </p>
         </div>
         {link && (

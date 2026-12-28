@@ -43,6 +43,7 @@ const LandingPage = ({ id, children }: { id: LandingId; children?: ReactNode }) 
   const path = routes[id][lang];
   const isCatering = CATERING.includes(id);
   const nextB = useNextBuffet();
+  const special = id === 'buffet' ? nextB?.special : undefined;
 
   const breadcrumb = {
     '@context': 'https://schema.org',
@@ -85,12 +86,23 @@ const LandingPage = ({ id, children }: { id: LandingId; children?: ReactNode }) 
           transition={{ duration: 0.6 }}
           className="relative z-10 text-center text-white px-4 max-w-4xl"
         >
-          <p className="text-sm uppercase tracking-widest mb-4" style={{ color: '#EBCDAD' }}>{c.hero.kicker}</p>
+          <p className="text-sm uppercase tracking-widest mb-4" style={{ color: '#EBCDAD' }}>{special ? special.kicker[lang] : c.hero.kicker}</p>
           <h1 className="text-4xl md:text-6xl font-serif mb-5 text-white" style={{ fontWeight: 400 }}>{c.hero.h1}</h1>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto" style={{ fontWeight: 400 }}>{c.hero.lead}</p>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto" style={{ fontWeight: 400 }}>{special ? special.lead[lang] : c.hero.lead}</p>
           {id === 'buffet' && nextB && (
             <p className="inline-block mt-6 px-5 py-2 rounded-full text-base md:text-lg font-semibold" style={{ backgroundColor: '#E8833A', color: '#401400' }}>
-              {L('Prochain buffet : ', 'Next buffet: ')}{formatBuffetDate(nextB.date, lang)} · 12h–17h
+              {L('Prochain buffet : ', 'Next buffet: ')}{formatBuffetDate(nextB.date, lang)} · {nextB.hours[lang]}
+            </p>
+          )}
+          {special && (
+            <p className="mt-4 text-white/90 max-w-2xl mx-auto">{special.extra[lang]}</p>
+          )}
+          {id === 'buffet' && nextB?.cancelled && (
+            <p className="mt-2 text-white/90 max-w-2xl mx-auto">
+              {L(
+                `Pas de buffet le ${formatBuffetDate(nextB.cancelled, lang)} : le restaurant est ouvert à la carte, de 12h à 17h.`,
+                `No buffet on ${formatBuffetDate(nextB.cancelled, lang)}: we are open with the regular menu, 12pm to 5pm.`
+              )}
             </p>
           )}
         </motion.div>
